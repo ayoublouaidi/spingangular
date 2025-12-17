@@ -1,0 +1,89 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Gradle
+.gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# IDE
+.idea/
+*.iws
+*.iml
+*.ipr
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+.vscode/
+*.launch
+
+# Node
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Angular
+dist/
+dist-ssr/
+*.ngsummary.json
+*.ngfactory.ts
+*.ngsummary.json
+*.ngfactory.ts
+
+# Build output
+out-tsc/
+.angular/cache/
+
+# Testing
+/coverage
+/karma-coverage
+/coverage/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Local development
+.quarkus/
+.sass-cache/
+.vertx/
+
+# Package files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Executables
+*.exe
+*.out
+*.lock
+*.dll
+*.so
+*.dylib
+*.pdb
+*.suo
+*.njsproj
+*.sln
+*.sw?
