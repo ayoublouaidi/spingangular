@@ -1,89 +1,42 @@
-# Maven
-target/
-!.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
+# See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
 
-# Gradle
-.gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
-
-# IDE
-.idea/
-*.iws
-*.iml
-*.ipr
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings/
-.springBeans
-.sts4-cache/
-.vscode/
-*.launch
+# Compiled output
+/dist
+/tmp
+/out-tsc
+/bazel-out
 
 # Node
-node_modules/
+/node_modules
 npm-debug.log
-yarn-debug.log
 yarn-error.log
 
-# Angular
-dist/
-dist-ssr/
-*.ngsummary.json
-*.ngfactory.ts
-*.ngsummary.json
-*.ngfactory.ts
+# IDEs and editors
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
 
-# Build output
-out-tsc/
-.angular/cache/
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/*
 
-# Testing
+# Miscellaneous
+/.angular/cache
+.sass-cache/
+/connect.lock
 /coverage
-/karma-coverage
-/coverage/
+/libpeerconnection.log
+testem.log
+/typings
 
-# Environment
-.env
-.env.local
-.env.*.local
-
-# Logs
-logs/
-*.log
-
-# System Files
+# System files
 .DS_Store
 Thumbs.db
-
-# Local development
-.quarkus/
-.sass-cache/
-.vertx/
-
-# Package files
-*.jar
-*.war
-*.nar
-*.ear
-*.zip
-*.tar.gz
-*.rar
-
-# Executables
-*.exe
-*.out
-*.lock
-*.dll
-*.so
-*.dylib
-*.pdb
-*.suo
-*.njsproj
-*.sln
-*.sw?

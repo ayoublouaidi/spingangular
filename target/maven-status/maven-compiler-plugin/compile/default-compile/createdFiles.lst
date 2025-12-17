@@ -1,0 +1,4 @@
+com\yourapp\participant\ParticipantServiceApplication.class
+com\yourapp\participant\repository\ParticipantRepository.class
+com\yourapp\participant\controller\ParticipantController.class
+com\yourapp\participant\entity\Participant.class
